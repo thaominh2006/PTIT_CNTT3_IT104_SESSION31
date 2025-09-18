@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "bai viet 01",
+      "image": "https://kimipet.vn/wp-content/uploads/2025/02/cho-pomeranian-thuan-chung.jpg",
+      "date": "15/01/2025",
+      "status": true,
+      "content": "noi dung bai viet 01"
+    },
+    {
+      "id": 2,
+      "title": "bai viet 02",
+      "image": "https://kimipet.vn/wp-content/uploads/2025/02/cho-pomeranian-thuan-chung.jpg",
+      "date": "12/07/2025",
+      "status": true,
+      "content": "noi dung bai viet 02"
+    },
+    {
+      "id": 3,
+      "title": "bai viet 03",
+      "image": "https://kimipet.vn/wp-content/uploads/2025/02/cho-pomeranian-thuan-chung.jpg",
+      "date": "20/09/2025",
+      "status": true,
+      "content": "noi dung bai viet 03"
+    }
+  ]
+}
